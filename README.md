@@ -1,4 +1,3 @@
-# r-biology-plots
 
 # Beak Length Distribution in *Parus major*
 
